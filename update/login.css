@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+     background:  url(cold.jpg);
+      width: 400px;
+  height: 800px; 
+   background-repeat: no-repeat;
+background-size: cover; }
+h1{
+    margin-bottom: 20px;
+    color: #15b6ff;
+}
+
+.container {
+    width: 300px;
+    margin: 150px auto auto ;
+    background:rgba(251, 252, 253, 0.8);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    left: 525px;
+    bottom: 200px; ;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+ 
+}
+.gendre{
+    
+    width: 300px;
+    background: white;
+    text-align: center;
+     border: 1px solid #ccc;
+    border-radius: 10px;
+   
+        
+}
+
+
+select{
+    
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+   
+      
+    
+}
+
+    
+    button {
+    width: 50%;
+    padding: 10px;
+    background: #4facfe;
+    color: white;
+      margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    }
+footer {
+position: relative;
+    left: 500px;
+    background: white;
+      border-radius: 10px;
+    width: 350px;
+font-weight: bolder;
+font-size: larger;
+color: #F77F00;
+text-align: center;
+}
